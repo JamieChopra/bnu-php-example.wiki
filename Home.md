@@ -1,3 +1,6 @@
+## Documentation
+
+The documented report for this project can be found [here](https://github.com/JamieChopra/bnu-php-example/blob/master/C0551%20Open%20Source%20Systems%20CW2%20-%20Jamie%20Chopra%2022015094.docx)
 
 ## Default Credentials
 
